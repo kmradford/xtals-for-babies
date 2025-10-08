@@ -1,8 +1,3 @@
----
-title: "intro"
-date: 2025-10-08
----
-
 ## Structural biology requires particle amplification
 
 Structural biology requires particle amplification
